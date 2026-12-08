@@ -73,17 +73,6 @@ export const PROJECT_SCREENSHOTS: Record<string, ProjectScreenshotsConfig> = {
     contributionLayout: 'two-column',
     decisionScreens: [
       {
-        id: 'ai-06',
-        fileName: 'ai-06-voice.png',
-        imageUrl: '/assets/ai-06-voice.png',
-        label: 'ai-06-voice.png',
-        imageAlt: 'The listening sheet with a live waveform, next to a voice note with its transcription.',
-        aspectRatio: 'portrait',
-        customAspectRatio: '4 / 5',
-        preFramed: true,
-        deviceType: 'mobile',
-      },
-      {
         id: 'ai-07',
         fileName: 'ai-07-two-way-audio.png',
         imageUrl: '/assets/ai-07-two-way-audio.png',
@@ -105,29 +94,7 @@ export const PROJECT_SCREENSHOTS: Record<string, ProjectScreenshotsConfig> = {
         preFramed: true,
         deviceType: 'mobile',
       },
-      {
-        id: 'ai-09',
-        fileName: 'ai-09-limits.png',
-        imageUrl: '/assets/ai-09-limits.png',
-        label: 'ai-09-limits.png',
-        imageAlt: 'Two messages explaining the voice limit and the subscription needed for doubts, each with a Talk to an expert button.',
-        aspectRatio: 'portrait',
-        customAspectRatio: '4 / 5',
-        preFramed: true,
-        deviceType: 'mobile',
-      },
     ],
-    showcaseScreen: {
-      id: 'ai-10',
-      fileName: 'ai-10-journey.png',
-      imageUrl: '/assets/ai-10-journey.png',
-      label: 'ai-10-journey.png',
-      imageAlt: 'The AINA journey from the introduction to diagnosis, insights, booking, voice, and doubt solving.',
-      aspectRatio: 'wide',
-      customAspectRatio: '2800 / 1000',
-      preFramed: true,
-      deviceType: 'desktop',
-    },
   },
 
   'onboarding-experience': {

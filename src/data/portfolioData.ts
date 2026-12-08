@@ -105,7 +105,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       "Study-only scope: AINA answers academic questions only. Off-topic questions needed a friendly redirect, not an error.",
       "Limited free access: Voice conversations have a usage limit, and asking doubts needs a paid subscription.",
       "A clear next step: Conversations should naturally lead students to book a session with an academic expert.",
-      "Two ways to talk: Students can type, tap, or speak, in more than one language, and AINA can speak back.",
+      "Two ways to talk: Students can type or speak, in more than one language, and AINA can speak back.",
     ],
     myContribution: [
       "Designed the chat UI: message bubbles, answer chips, insight and confirmation cards, and the input bar.",
@@ -115,7 +115,6 @@ export const PROJECTS: ProjectCaseStudy[] = [
       "Designed the doubt-solving flow: photo capture, cropping, subject selection, and the step-by-step answer layout.",
       "Designed the limit states for voice and doubts.",
       "Worked with product managers and engineers through handoff and UAT.",
-      "AINA's avatar was created by the branding team. I designed the experience around it.",
     ],
     cardBullets: [
       "A guided 7-question chat that turns study habits into personalised insights",
@@ -144,11 +143,6 @@ export const PROJECTS: ProjectCaseStudy[] = [
           "Doubt answers are split into a Solution Steps card and a final Solution card, so students can follow the reasoning, not just copy the answer. If a doubt isn't resolved, students can tell AINA what went wrong with one tap.",
       },
       {
-        title: "Voice That Works Both Ways",
-        description:
-          "A clear listening state shows AINA is hearing the student. Voice notes include a transcription, so students can check what AINA understood. In two-way audio, AINA speaks back with her avatar on screen.",
-      },
-      {
         title: "Limits as a Next Step",
         description:
           "When students reach the voice limit, or try to ask doubts without a subscription, a clear message explains why and offers a way forward: talk to an academic expert.",
@@ -156,8 +150,6 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
     outcome:
       "AINA shipped as part of the Infinity Learn student app.",
-    whatIdMeasure:
-      "How many students finish the 7-question diagnosis, how often insights lead to a booked session, how many doubts get marked as unresolved and why, and how students split between text and voice.",
     reflection:
       "Designing an AI mentor isn't only about good answers. It's about making the limits feel clear and fair, so students always know what AINA can do and where to go next.",
     confidentialityNote:
@@ -300,7 +292,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     coverObjectPosition: "center",
     needsScreenshotUpload: false,
     overview:
-      "Meta Jr is a learning app for K–5 students, bringing lessons, tests, homework, and activities into one experience on desktop and mobile. I led its visual refresh: the mascots, subject icons, the colour identity of each module, and UI refinement. Another designer supported me in completing the flows.",
+      "Meta Jr is a learning app for K–5 students, bringing lessons, tests, homework, and activities into one experience on desktop and mobile. I led its visual refresh: the mascots, subject icons, the colour identity of each module, and UI refinement.",
     theChallenge:
       "The existing app had become visually dated and relied on conventional UI patterns that didn't connect with young children. The goal was to make it playful, approachable, and easy to navigate, without changing the backend, the timeline, or the navigation structure.",
     constraintsAndContext: [

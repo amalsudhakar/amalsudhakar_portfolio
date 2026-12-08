@@ -69,7 +69,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
                 <img
                   src={PERSONAL_INFO.portraitUrl}
                   alt="Portrait photo of Amal Sudhakar"
-                  className="w-full h-full object-cover object-center grayscale hover:grayscale-0 transition-all duration-500"
+                  className="w-full h-full object-cover object-center md:grayscale md:hover:grayscale-0 transition-all duration-500"
                   loading="eager"
                   referrerPolicy="no-referrer"
                 />

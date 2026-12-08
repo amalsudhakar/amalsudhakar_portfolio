@@ -213,19 +213,27 @@ export const CaseStudyView: React.FC<CaseStudyViewProps> = ({
           <h2 className="font-serif text-2xl text-[#282923]">Key Design Decisions</h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {project.keyDesignDecisions.map((decision, dIdx) => (
-              <div
-                key={dIdx}
-                className="bg-[#FFFEFB] border border-[#DED7CB] rounded-lg p-6 space-y-2.5 shadow-2xs"
-              >
-                <h3 className="font-serif text-lg font-medium text-[#282923]">
-                  {decision.title}
-                </h3>
-                <p className="text-sm text-[#69695F] leading-relaxed">
-                  {decision.description}
-                </p>
-              </div>
-            ))}
+            {project.keyDesignDecisions.map((decision, dIdx) => {
+              const isOddLastCard =
+                project.keyDesignDecisions.length % 2 === 1 &&
+                dIdx === project.keyDesignDecisions.length - 1;
+
+              return (
+                <div
+                  key={dIdx}
+                  className={`bg-[#FFFEFB] border border-[#DED7CB] rounded-lg p-6 space-y-2.5 shadow-2xs ${
+                    isOddLastCard ? 'md:col-span-2' : ''
+                  }`}
+                >
+                  <h3 className="font-serif text-lg font-medium text-[#282923]">
+                    {decision.title}
+                  </h3>
+                  <p className="text-sm text-[#69695F] leading-relaxed">
+                    {decision.description}
+                  </p>
+                </div>
+              );
+            })}
           </div>
 
           {/* Screenshot Placeholders: Positioned alongside Key Decisions */}
