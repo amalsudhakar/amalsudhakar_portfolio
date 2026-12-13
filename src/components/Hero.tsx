@@ -17,7 +17,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
               <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] leading-[1.18] text-[#282923] tracking-tight text-balance">
                 <span className="block overflow-hidden py-1">
                   <span className="hero-mask-line-1 block">
-                    Self-taught product designer, turning messy requirements into clear, crafted products.
+                    I turn complex problems into products people get right away.
                   </span>
                 </span>
                 <span className="block overflow-hidden py-1">
