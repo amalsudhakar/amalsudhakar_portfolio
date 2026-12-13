@@ -64,9 +64,9 @@ export const PERSONAL_INFO = {
   location: "Bengaluru, Karnataka, India",
   timezone: "Asia/Kolkata",
   statusBadge: "Open to new opportunities",
-  heroHeading: "I’m a self-taught designer turning complex problems into intuitive experiences.",
+  heroHeading: "I turn complex problems into products people get right away.",
   heroSubheading:
-    "Product designer focused on UX problem-solving, interaction design, and thoughtful UI craft. I translate product requirements into intuitive user journeys and scalable interfaces, balancing user needs, business goals, and usability.",
+    "With a computer science background, I design end-to-end experiences that balance what users need, what the business wants, and what engineering can ship, from the first PRD to final testing.",
   aboutParagraphs: [
     "I’m a UI/UX Designer working across product experiences, from complex user flows and interaction design to polished, scalable interfaces. I enjoy turning product requirements into clear, intuitive experiences in collaboration with product and engineering teams.",
     "I enjoy simplifying ambiguity through product thinking, interaction design, and strong visual craft. Whether building new experiences or improving existing ones, I focus on creating solutions that are intuitive for users, scalable for teams, and aligned with business goals.",
